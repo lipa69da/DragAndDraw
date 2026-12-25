@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">DragAndDraw</string>
+    <string name="canvas_empty_description">Drawing canvas. No boxes drawn yet. Drag your finger to draw a box.</string>
+    <plurals name="canvas_summary_description">
+        <item quantity="one">%1$d box drawn. Approximately %2$d percent of the screen is covered.</item>
+        <item quantity="other">%1$d boxes drawn. Approximately %2$d percent of the screen is covered.</item>
+    </plurals>
+</resources>
